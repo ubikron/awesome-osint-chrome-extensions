@@ -155,6 +155,7 @@
 | --- | --- |
 | [Insfo](https://chromewebstore.google.com/detail/insfo-ig-follower-export/bckleejkdhlponanidmjfjdigpahlado) | IG follower export & analysis tool  |
 | [Story Saver](https://chromewebstore.google.com/detail/story-saver/mafcolokinicfdmlidhaebadidhdehpk) |  Download & Save stories from Facebook, Instagram, and WhatsApp |
+| [iStoryTracker](https://chromewebstore.google.com/detail/istorytracker/jiglcajkfkejkpjflloigcjfmgmkdghk) | Save available Stories and export all posts and Reels from a public Instagram profile to ZIP |
 
 ### [](#facebook)Facebook
 
