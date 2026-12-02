@@ -161,6 +161,7 @@
 | Link | Description |
 | --- | --- |
 | [DumpItBlue+ ](https://chromewebstore.google.com/detail/dumpitblue%2B/igmgknoioooacbcpcfgjigbaajpelbfe/related) | Dump Facebook posts (and other stuff) for analysis or reporting purposes |
+| [AdScope — Meta Ad Library CSV & Media Exporter](https://chromewebstore.google.com/detail/jmigcgdcpoghgkbokfelloifipklndbf) | Export Meta Ad Library ads to CSV/JSON with unwrapped l.facebook.com landing URLs and media downloads |
 
 
 ### [](#github)Github
