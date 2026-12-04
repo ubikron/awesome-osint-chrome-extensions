@@ -146,6 +146,7 @@
 | [Eightify: AI YouTube Summarizer ](https://chromewebstore.google.com/detail/eightify-ai-youtube-summa/cdcpabkolgalpgeingbdcebojebfelgb/related) | Instant Video Summary, Key Insights Extraction, Top Comments Overview |
 | [YouTube Booster ](https://chromewebstore.google.com/detail/youtube-booster/dajnidicmkknmmbapmmmlemjdfolgjnf/related) | Video speed, audio normalization, OSINT, auto pause, looped #shorts, video markers, keywords, and more |
 | [YouTube Timestamp Comments ](https://chromewebstore.google.com/detail/youtube-timestamp-comment/khngjoedfeicfbjlcfmiigbokbnlibei/related) | Displays timestamp comments on YouTube  |
+| [Downscript](https://panaweb.top/downscript/) | Locally search, filter, and export YouTube transcripts (SRT/VTT/TXT/MD/JSON) and video comments (CSV/JSON/Excel/MD) plus capture videos, with no cloud upload |
 | [Screenshot YouTube ](https://chromewebstore.google.com/detail/screenshot-youtube/gjoijpfmdhbjkkgnmahganhoinjjpohk/related?hl=en) | Take a screenshot of any YouTube video with one click |
 
 
@@ -175,6 +176,7 @@
 | Link | Description |
 | --- | --- |
 | [Control panel for Twitter ](https://github.com/insin/control-panel-for-twitter) | Gives you more control over Twitter and adds missing features and UI improvements  |
+| [Posthaul](https://panaweb.top/posthaul/) | Locally archive and export X (Twitter) profiles, replies, bookmarks, likes, and media to CSV, JSON, Excel, or Markdown without an X API key |
 
 
 ### [](#idfinders)ID finders
@@ -358,6 +360,7 @@
 | --- | --- |
 | [Go Full Page ](https://chromewebstore.google.com/detail/gofullpage-full-page-scre/fdpohaocaechififmbbbbbknoalclacl) | Taking a screenshots of an entire web page |
 | [FireShot ](https://chromewebstore.google.com/detail/take-webpage-screenshots/mcbpblocgmgfnpjjppndjkmgjaogfceg) | Take full webpage screenshots. Capture, edit and save them to PDF/JPEG/GIF/PNG, upload, print, send to OneNote, clipboard or email |
+| [Screenshot a Tab](https://panaweb.top/screenshot-a-tab/) | Full-page and nested-panel scrolling screenshot extension (chats, dashboards, feeds) with optional auto PII blur and local PNG/JPG/linked PDF export |
 
 > [!NOTE] 
 > Ubikron allows you to take screen clippings of webpages, annotate and tag it and send it for OCR/AI description.
