@@ -329,6 +329,7 @@
 | [Single file](https://github.com/gildas-lormeau/SingleFile) | Saving a faithful copy of a complete web page in a single HTML file |
 | [Web Page Downloader ](https://chromewebstore.google.com/detail/web-page-downloader/aeojmgngnebhbjpncamiplkimkbnmpmk) | Download and save entire web pages, including linked resources, for offline viewing |
 | [Save Webpages Offline As MHTML ](https://chromewebstore.google.com/detail/save-webpages-offline-as/nfbcfginnecenjncdjhaminfcienmehn) | Save offline copy of current tab as MHTML |
+| [Cotton for OSINT Researchers and Fact-checkers](https://www.heycotton.app/for/osint-researchers) | Saves a whole long page as one picture, keeps a copy of a page's words and shows what changed when you return, and keeps the trail of pages that led to a find |
 
 > [!NOTE] 
 > Ubikron saves web pages in MHTML (reflecting its current state as accurately as possible).
