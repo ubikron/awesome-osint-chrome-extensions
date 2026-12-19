@@ -129,6 +129,7 @@
 | --- | --- |
 | [Fake news debunker by InVID & WeVerify ](https://chromewebstore.google.com/detail/fake-news-debunker-by-inv/mhccpoafgdgbhnjfhkcmgknndkeenfhe?hl=en) | Verification “Swiss army knife” |
 | [Media Bias Fact Check ](https://chromewebstore.google.com/detail/media-bias-fact-check/ganicjnkcddicfioohdaegodjodcbkkh) | Show Media Bias / Fact Check ratings for Facebook, Twitter and news websites as you browse  |
+| [Unsaid ](https://unsaid.click/go/osint-chrome-extensions/) | Chrome and Firefox extension that shows, next to a YouTube video, what it claims, whether each claim is backed by a source, and the interests at stake. Automated AI analysis of the captions, to be double-checked; free tier and paid plan. |
 
 
 -----
