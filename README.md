@@ -147,6 +147,7 @@
 | [YouTube Booster ](https://chromewebstore.google.com/detail/youtube-booster/dajnidicmkknmmbapmmmlemjdfolgjnf/related) | Video speed, audio normalization, OSINT, auto pause, looped #shorts, video markers, keywords, and more |
 | [YouTube Timestamp Comments ](https://chromewebstore.google.com/detail/youtube-timestamp-comment/khngjoedfeicfbjlcfmiigbokbnlibei/related) | Displays timestamp comments on YouTube  |
 | [Screenshot YouTube ](https://chromewebstore.google.com/detail/screenshot-youtube/gjoijpfmdhbjkkgnmahganhoinjjpohk/related?hl=en) | Take a screenshot of any YouTube video with one click |
+| [CleanTranscript](https://chromewebstore.google.com/detail/lbjobeohjnfkkhjdolkhngikbecnabeo) | Zero-host-permission (`activeTab` only) extension to extract clean, timestamp-free YouTube transcripts, SRT/VTT subtitles, and Obsidian Markdown with no login. |
 
 
 ### [](#instagram)Instagram
