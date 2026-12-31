@@ -422,3 +422,5 @@ Don't miss our updates! [Linkedin](https://www.linkedin.com/company/ubikron/) [Y
 
 
 -----
+
+- [SERP AI](https://neocortexai.in/serp-ai) - Chrome extension to analyze Google Search Results (SERPs) with AI, inspect ranking signals, and audit search results locally.
